@@ -1,0 +1,9 @@
+# Supabase CLI project configuration.
+# See: https://supabase.com/docs/guides/local-development/cli/config
+
+project_id = "production-agent-lab"
+
+[functions.agent-chat]
+# Public function — anonymous visitors invoke it with just the anon key, no
+# signed-in user required.
+verify_jwt = false
